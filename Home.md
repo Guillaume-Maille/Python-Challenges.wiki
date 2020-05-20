@@ -21,12 +21,12 @@ REPEAT
     ENDIF
 UNTIL IsFound = TRUE OR EOF("Books")
 
-IF IsFound = FALSE
+> IF IsFound = FALSE
    THEN
      OUTPUT "No Author found"
 ENDIF
 
-def task3():
+> def task3():
     x = True
     found = True
     while x:
@@ -55,4 +55,4 @@ def task3():
                 if book_found == 0:
                     print("Book not found.")
 
-task3()> 
+task3()
