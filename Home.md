@@ -8,7 +8,7 @@ For this code to work you will need to have downloaded [this .txt file](https://
 
 ### Part 1
 
-`OPENFILE "Books" FOR READ
+> OPENFILE "Books" FOR READ
 IsFound ← FALSE
 OUTPUT "Enter Author"
 INPUT Author
@@ -55,4 +55,4 @@ def task3():
                 if book_found == 0:
                     print("Book not found.")
 
-task3()`
+task3()> 
