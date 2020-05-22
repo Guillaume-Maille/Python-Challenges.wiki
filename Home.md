@@ -3,7 +3,7 @@ Welcome to the Python-Challenges wiki!
 **In this wiki, I will talk about some of of my code.**
 **In the title of each section of code there is a link to that code.**
 
-### [Booksort](https://github.com/Guillaume-Maille/Python-Challenges/tree/master/Booksort)
+## [Booksort](https://github.com/Guillaume-Maille/Python-Challenges/tree/master/Booksort)
 
 The aim of this code was to design a program with a menu-driven interface that could add a new book, search for a book, and terminated when asked to do so. 
 
