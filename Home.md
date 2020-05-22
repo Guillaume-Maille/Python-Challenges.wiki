@@ -1,9 +1,6 @@
 Welcome to the Python-Challenges wiki!
 
-## My Booksort Code
-
-
-
+**In this wiki, I will talk about some of of my code.**
 
 ### Part 1
 
