@@ -7,7 +7,10 @@ Welcome to the Python-Challenges wiki!
 
 The aim of this code was to design a program with a menu-driven interface that could add a new book, search for a book, and terminated when asked to do so. 
 
+
 I started off with a .txt file with data laid out in a specific way for the code to work. The data consists of in book name, followed by the author and genre of the book.
+
+Each row looks like this:
 
 `book1,author1,genre1`
 
